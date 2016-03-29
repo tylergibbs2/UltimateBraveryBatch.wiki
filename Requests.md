@@ -1,0 +1,1 @@
+- Create JSON file in League of Legends folder.
